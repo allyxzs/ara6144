@@ -1,0 +1,33 @@
+{
+ "n": 6144,
+ "name": "Music Listening Curator",
+ "function": "Plan listening sessions and keep a local music diary",
+ "palette": "#fbbf24",
+ "layout": "crossing",
+ "port": 61440,
+ "defaults": [
+  40.0,
+  14.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  26.0,
+  2.6,
+  34.0,
+  35.0
+ ],
+ "inputs": [
+  "Listening sessions planned",
+  "Sessions already enjoyed",
+  "Sessions per week",
+  "Weeks left"
+ ],
+ "outputs": [
+  "Sessions left",
+  "Needed per week",
+  "Projected sessions",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M78 22 v52\" stroke=\"#fbbf24\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M78 22 q26 4 30 22 q-18-12-30-10z\" fill=\"#fbbf24\"/><ellipse cx=\"62\" cy=\"78\" rx=\"17\" ry=\"13\" fill=\"#fbbf24\" transform=\"rotate(-18 62 78)\"/></svg>"
+}
